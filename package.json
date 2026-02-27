@@ -1,0 +1,15 @@
+{
+  "name": "fashionforge-monorepo",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "frontend/react-app",
+    "backend"
+  ],
+  "scripts": {
+    "install:all": "npm install --workspaces",
+    "dev": "npm --workspace backend run dev & npm --workspace frontend/react-app run dev",
+    "test": "npm run test --workspace frontend/react-app && npm run test --workspace backend",
+    "lint": "npm run lint --workspace frontend/react-app && npm run lint --workspace backend"
+  }
+}
