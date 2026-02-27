@@ -8,11 +8,8 @@
   ],
   "scripts": {
     "install:all": "npm install --workspaces",
-    "dev": "concurrently \"npm run dev --workspace frontend/react-app\" \"npm run dev --workspace backend\"",
+    "dev": "npm --workspace backend run dev & npm --workspace frontend/react-app run dev",
     "test": "npm run test --workspace frontend/react-app && npm run test --workspace backend",
     "lint": "npm run lint --workspace frontend/react-app && npm run lint --workspace backend"
-  },
-  "devDependencies": {
-    "concurrently": "^9.1.2"
   }
 }
